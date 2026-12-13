@@ -1,0 +1,14 @@
+{
+  "name": "@MeritesKORT/demo-package",
+  "version": "1.0.0",
+  "description": "учебная JavaScript-библиотека приветствий",
+  "main": "index.js",
+  "files": ["index.js"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeritesKORT/demo-package.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
