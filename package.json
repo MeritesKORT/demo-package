@@ -1,5 +1,5 @@
 {
-  "name": "@MeritesKORT/demo-package",
+  "name": "@meriteskort/demo-package",
   "version": "1.0.0",
   "description": "учебная JavaScript-библиотека приветствий",
   "main": "index.js",
